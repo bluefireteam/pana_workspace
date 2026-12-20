@@ -1,3 +1,7 @@
+## 0.1.2
+
+ - **FEAT**: read the settings of each package pubspec in a workspace ([#5](https://github.com/bluefireteam/pana_workspace/issues/5)). ([0b0a2769](https://github.com/bluefireteam/pana_workspace/commit/0b0a276993a033442eabdde305b678bd02902ed6))
+
 ## 0.1.1
 
  - **FIX**: shorten the action description to fit the Marketplace limit ([#2](https://github.com/bluefireteam/pana_workspace/issues/2)). ([2af1b3d4](https://github.com/bluefireteam/pana_workspace/commit/2af1b3d4f427d33c3e5b4283e9bc230da4a6aea0))
